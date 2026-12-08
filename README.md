@@ -16,6 +16,7 @@ Currently, I am deeply fascinated by and actively working on developing gpt-base
 ## Projects
 
 ### Developer tools
+- [2026/09/01] [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed Streamable HTTP MCP servers (keyless docs + Ed25519 prepaid spend-only) and OpenAPI 3.0.3 spec enabling autonomous agents to issue virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards.
 - [2023/09/12] [agents](https://github.com/aiwaves-cn/agents) - An Open-source Framework for Autonomous Language Agents
 - [2023/08/10] [ModelScope-Agent](https://github.com/modelscope/modelscope-agent) - An Agent Framework Connecting Models in ModelScope with the World
 - [2023/05/25] [Gorilla](https://github.com/ShishirPatil/gorilla) - An API store for LLMs
