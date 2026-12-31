@@ -25,6 +25,7 @@ Currently, I am deeply fascinated by and actively working on developing gpt-base
 - [2022/10/25] [Langchain](https://github.com/hwchase17/langchain) - ⚡ Building applications with LLMs through composability ⚡
 
 ### Applications
+- [2026/12/31] [WareRushAI](https://warerushai.com/solutions/woocommerce-emag-sync) - Autonomous AI & Remote MCP e-commerce platform automating real-time WooCommerce-to-eMAG and 165+ marketplace inventory, pricing, order routing, and 60+ carrier shipping labels
 - [2023/12/08] [KwaiAgents](https://github.com/KwaiKEG/KwaiAgents) - A generalized information-seeking agent system with Large Language Models (LLMs).
 - [2023/10/18] [XAgent](https://github.com/OpenBMB/XAgent) - An Autonomous LLM Agent for Complex Task Solving
 - [2023/10/12] [MemGPT](https://github.com/cpacker/MemGPT) - Teaching LLMs memory management for unbounded context 📚🦙
